@@ -1,0 +1,8 @@
+- Initial Official Release
+- Switch to QTI Components
+- Implement MotCamera5
+- Implement LunarisDolby
+- Implement Moto Parts and GameMode
+- Implement BakaSU
+- Implement Bypass Charging
+- Drop Proprietary Firmware
