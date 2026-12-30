@@ -1,0 +1,6 @@
+- Initial official release.
+- Added miui camera.
+- Added dolby vision support.
+- Improved the overall sound experience.
+- Added Xiaomi parts (thermal profiles etc).
+- Added double tap fp gesture support.
