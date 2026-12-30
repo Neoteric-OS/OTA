@@ -1,0 +1,6 @@
+Source:
+* Fix font preview and include variable font preview
+* Rename cancel button in charging control notification to "Charge full this time"
+* Fix per app volume still being applied after it being disabled and make it persist on reboots
+* New per app volume icon
+* Updater and recovery improvements
