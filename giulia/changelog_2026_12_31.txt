@@ -1,0 +1,6 @@
+Device:
+• Initial Official update.
+• Migrated audio HAL to AIDL
+• Switched to DolbyManager AIDL
+• Updated Display HAL to DISPLAY.LA.4.0.r2-10400-lanai.0
+• Misc DTs cleanups
